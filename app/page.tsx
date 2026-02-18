@@ -6,7 +6,7 @@ import { SkillsSection } from '@/components/sections/skills'
 import { FeaturedProjectsSection } from '@/components/sections/featured-projects'
 
 export const metadata = {
-  title: 'Ali Haider | Full Stack Developer & Cloud Engineer',
+  title: 'Ali Haider | Software & Cloud Engineer',
   description: 'Building scalable, performant web applications and intelligent systems.',
 }
 

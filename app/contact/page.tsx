@@ -148,10 +148,10 @@ export default function ContactPage() {
                 <h3 className="font-semibold text-foreground">Email</h3>
               </div>
               <a
-                href="mailto:contact@example.com"
+                href="mailto:alihaiderur1415@gmail.com"
                 className="text-muted-foreground hover:text-accent transition-colors break-all"
               >
-                contact@example.com
+                alihaiderur1415@gmail.com
               </a>
             </div>
 
@@ -169,7 +169,7 @@ export default function ContactPage() {
               <h3 className="font-semibold text-foreground mb-4">Connect on Social</h3>
               <div className="space-y-2">
                 <a
-                  href="https://github.com"
+                  href="https://github.com/AliHaider1415"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 p-3 bg-secondary border border-border rounded-lg hover:border-accent/50 hover:bg-secondary transition-all"
@@ -178,7 +178,7 @@ export default function ContactPage() {
                   <span className="text-muted-foreground hover:text-foreground">GitHub</span>
                 </a>
                 <a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/in/ali-haider-a3a4151b3/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 p-3 bg-secondary border border-border rounded-lg hover:border-accent/50 hover:bg-secondary transition-all"

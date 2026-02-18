@@ -12,7 +12,7 @@ export function Footer() {
           <div>
             <h3 className="font-bold text-lg text-foreground mb-2">Ali Haider</h3>
             <p className="text-muted-foreground text-sm">
-              Full Stack Developer & Cloud Engineer building scalable systems and intelligent applications.
+              Software & Cloud Engineer building scalable systems and intelligent applications.
             </p>
           </div>
 
@@ -60,7 +60,7 @@ export function Footer() {
             <h4 className="font-semibold text-foreground mb-4">Connect</h4>
             <div className="flex space-x-4">
               <a
-                href="https://github.com"
+                href="https://github.com/AliHaider1415"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-accent transition-colors"
@@ -69,7 +69,7 @@ export function Footer() {
                 <span className="sr-only">GitHub</span>
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/ali-haider-a3a4151b3/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-accent transition-colors"
@@ -78,7 +78,7 @@ export function Footer() {
                 <span className="sr-only">LinkedIn</span>
               </a>
               <a
-                href="mailto:contact@example.com"
+                href="mailto:ali.haider1415@gmail.com"
                 className="text-muted-foreground hover:text-accent transition-colors"
               >
                 <Mail size={20} />

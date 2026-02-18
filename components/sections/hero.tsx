@@ -25,7 +25,7 @@ export function HeroSection() {
             <div>
               <h1 className="text-5xl sm:text-6xl font-bold text-foreground mb-4 leading-tight">
                 <span className="text-balance">
-                  Full Stack Developer <span className="text-accent">|</span> Cloud Engineer
+                  Software <span className="text-accent">|</span> Cloud Engineer
                 </span>
               </h1>
               <p className="text-xl text-muted-foreground leading-relaxed">
@@ -51,7 +51,7 @@ export function HeroSection() {
                 className="border-border hover:bg-secondary bg-transparent"
                 asChild
               >
-                <a href="/cv.pdf" download>
+                <a href="https://drive.google.com/file/d/1xTDggMdSj2BqWDxABloDe_RlM0i1y_AI/view?usp=drive_link" download>
                   <Download className="mr-2 h-4 w-4" />
                   Download CV
                 </a>
@@ -69,13 +69,13 @@ export function HeroSection() {
             {/* Quick Stats */}
             <div className="flex flex-wrap gap-6 pt-8 border-t border-border">
               <div>
-                <p className="text-2xl font-bold text-accent">4+</p>
+                <p className="text-2xl font-bold text-accent">2+</p>
                 <p className="text-sm text-muted-foreground">Years Experience</p>
               </div>
-              <div>
+              {/* <div>
                 <p className="text-2xl font-bold text-accent">15+</p>
                 <p className="text-sm text-muted-foreground">Projects Completed</p>
-              </div>
+              </div> */}
               <div>
                 <p className="text-2xl font-bold text-accent">GCP</p>
                 <p className="text-sm text-muted-foreground">ACE Certified</p>
@@ -110,8 +110,10 @@ export function HeroSection() {
                       developer: <span className="text-accent">'Ali Haider'</span>,
                     </div>
                     <div className="ml-4">
-                      skills: [<span className="text-accent">'React'</span>,{' '}
-                      <span className="text-accent">'Node.js'</span>,{' '}
+                      skills: [<span className="text-accent">'Django'</span>,{' '}
+                      <span className="text-accent">'Nest.js'</span>,{' '}
+                      <span className="text-accent">'Docker'</span>,{' '}
+                      <span className="text-accent">'Kubernetes'</span>,{' '}
                       <span className="text-accent">'GCP'</span>],
                     </div>
                     <div className="ml-4">

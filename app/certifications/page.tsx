@@ -56,7 +56,7 @@ export default function CertificationsPage() {
                   <p className="text-sm text-muted-foreground">Issued: {cert.year}</p>
                 </div>
 
-                {/* Verify Button */}
+                {/* Verify Button
                 <Button
                   variant="outline"
                   size="sm"
@@ -64,7 +64,7 @@ export default function CertificationsPage() {
                   disabled
                 >
                   Verify Credential
-                </Button>
+                </Button> */}
               </div>
             ))}
           </div>

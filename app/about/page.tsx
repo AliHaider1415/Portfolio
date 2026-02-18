@@ -5,7 +5,7 @@ import { Briefcase, GraduationCap } from 'lucide-react'
 
 export const metadata = {
   title: 'About | Ali Haider',
-  description: 'Learn more about Ali Haider, Full Stack Developer and Cloud Engineer',
+  description: 'Learn more about Ali Haider, Software and Cloud Engineer',
 }
 
 export default function AboutPage() {
@@ -18,7 +18,7 @@ export default function AboutPage() {
         <div className="max-w-4xl mx-auto">
           <h1 className="text-5xl font-bold text-foreground mb-4">About Me</h1>
           <p className="text-xl text-muted-foreground">
-            Full Stack Developer and Cloud Engineer passionate about building scalable systems and intelligent applications.
+            Software and Cloud Engineer passionate about building scalable systems and intelligent applications.
           </p>
         </div>
       </section>
@@ -30,10 +30,10 @@ export default function AboutPage() {
           <div>
             <h2 className="text-3xl font-bold text-foreground mb-4">Professional Summary</h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-              I am a dedicated Full Stack Developer and Cloud Engineer with 4+ years of professional experience building scalable web applications and cloud infrastructure. My journey started with a passion for solving complex problems through code, and has evolved into expertise across the entire stack.
+              I am a dedicated Software and Cloud Engineer with 2+ years of professional experience building scalable web applications and cloud infrastructure. My journey started with a passion for solving complex problems through code, and has evolved into expertise across the entire stack.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-              I specialize in building end-to-end solutions using modern technologies like React, Next.js, Node.js, and Google Cloud Platform. My approach focuses on writing clean, maintainable code and creating performant systems that deliver real business value.
+              I specialize in building end-to-end solutions using modern technologies like Django, Nest.js, Next.js, Node.js, and Google Cloud Platform. My approach focuses on writing clean, maintainable code and creating performant systems that deliver real business value.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
               Beyond development, I&apos;m deeply interested in AI integration, DevOps practices, and mentoring junior developers. I believe in continuous learning and staying at the forefront of technology trends.
